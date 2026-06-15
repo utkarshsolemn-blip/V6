@@ -1,0 +1,680 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<meta name="description" content="K.C. Craft — India's premier jewellery manufacturer specializing in ultra-lightweight jewellery. Gold and silver chains, necklaces, bangles, rings and more."/>
+<meta name="keywords" content="jewellery manufacturer India, B2B jewellery, lightweight jewellery, gold chains manufacturer, silver jewellery, Mumbai jewellery manufacturer, wholesale jewellery"/>
+<meta property="og:title" content="K.C. Craft – Fine Jewellery Manufacturer, Mumbai"/>
+<meta property="og:description" content="India's premier jewellery manufacturer specializing in ultra-lightweight jewellery. Supplying retailers and wholesalers worldwide."/>
+<title>K.C. Craft – Fine Jewellery Manufacturer | Mumbai</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --gold:#C9A84C;--gold-light:#E8D5A0;--gold-dark:#8B6914;
+  --cream:#FAF8F4;--off-white:#F5F1EA;--charcoal:#1A1714;
+  --text:#2C2820;--muted:#7A7168;--border:#E0D9CC;
+  --white:#FFFFFF;--black:#0F0D0B;
+}
+html{scroll-behavior:smooth}
+body{font-family:'Jost',sans-serif;color:var(--text);background:var(--white);overflow-x:hidden}
+
+/* ── NAV ── */
+#nav{position:fixed;top:0;width:100%;z-index:1000;transition:all .4s ease;padding:0 5%;background:transparent}
+#nav.scrolled{background:rgba(15,13,11,.95);backdrop-filter:blur(12px);border-bottom:1px solid rgba(201,168,76,.2)}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;height:72px}
+.nav-logo{font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:600;color:var(--gold);letter-spacing:3px;text-transform:uppercase;cursor:pointer;text-decoration:none;line-height:1}
+.nav-logo span{color:var(--white)}
+.nav-logo small{display:block;font-size:8px;letter-spacing:3px;color:rgba(201,168,76,.6);font-weight:300;margin-top:2px;font-family:'Jost',sans-serif}
+.nav-links{display:flex;gap:28px;list-style:none}
+.nav-links a{color:rgba(255,255,255,.82);font-size:11px;letter-spacing:2px;text-transform:uppercase;text-decoration:none;transition:color .3s;cursor:pointer}
+.nav-links a:hover{color:var(--gold)}
+.nav-cta{background:var(--gold);color:var(--black);font-size:11px;letter-spacing:2px;text-transform:uppercase;padding:10px 22px;border:none;cursor:pointer;font-family:'Jost',sans-serif;font-weight:500;transition:all .3s}
+.nav-cta:hover{background:var(--gold-light)}
+.hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:4px}
+.hamburger span{width:22px;height:1.5px;background:var(--gold);display:block;transition:all .3s}
+@media(max-width:768px){.nav-links,.nav-cta{display:none}.hamburger{display:flex}}
+
+#mobile-menu{display:none;position:fixed;top:72px;left:0;width:100%;background:rgba(15,13,11,.97);padding:20px 5%;z-index:999;border-top:1px solid rgba(201,168,76,.2)}
+#mobile-menu.open{display:block}
+#mobile-menu a{display:block;color:rgba(255,255,255,.82);font-size:12px;letter-spacing:2px;text-transform:uppercase;text-decoration:none;padding:13px 0;border-bottom:1px solid rgba(255,255,255,.06);cursor:pointer}
+#mobile-menu a:hover{color:var(--gold)}
+
+/* ── HERO ── */
+#hero{position:relative;height:100vh;min-height:600px;display:flex;align-items:center;overflow:hidden;background:var(--black)}
+.hero-bg{position:absolute;inset:0;background:radial-gradient(ellipse at 60% 50%,#2A1F08 0%,#0F0D0B 65%)}
+.hero-particles{position:absolute;inset:0;overflow:hidden}
+.particle{position:absolute;width:2px;height:2px;background:var(--gold);border-radius:50%;opacity:0;animation:float linear infinite}
+@keyframes float{0%{opacity:0;transform:translateY(0) scale(0)}20%{opacity:.5}80%{opacity:.2}100%{opacity:0;transform:translateY(-120vh) scale(1.5)}}
+.hero-content{position:relative;z-index:2;padding:0 8%;max-width:680px}
+.hero-est{font-size:10px;letter-spacing:5px;text-transform:uppercase;color:rgba(201,168,76,.7);margin-bottom:14px;display:flex;align-items:center;gap:14px}
+.hero-est::before{content:'';width:32px;height:1px;background:rgba(201,168,76,.5)}
+.hero-h1{font-family:'Cormorant Garamond',serif;font-size:clamp(42px,6vw,80px);line-height:1.07;color:var(--white);font-weight:300;margin-bottom:18px}
+.hero-h1 em{font-style:italic;color:var(--gold);display:block}
+.hero-sub{font-size:14px;color:rgba(255,255,255,.52);line-height:1.85;max-width:440px;margin-bottom:40px;font-weight:300}
+.hero-btns{display:flex;gap:14px;flex-wrap:wrap}
+.btn-gold{background:var(--gold);color:var(--black);font-family:'Jost',sans-serif;font-size:11px;letter-spacing:2.5px;text-transform:uppercase;padding:14px 32px;border:none;cursor:pointer;font-weight:500;transition:all .35s}
+.btn-gold:hover{background:var(--gold-light);transform:translateY(-2px)}
+.btn-outline{background:transparent;color:var(--white);font-family:'Jost',sans-serif;font-size:11px;letter-spacing:2.5px;text-transform:uppercase;padding:13px 32px;border:1px solid rgba(255,255,255,.28);cursor:pointer;font-weight:400;transition:all .35s}
+.btn-outline:hover{border-color:var(--gold);color:var(--gold)}
+
+/* Hero image grid */
+.hero-visuals{position:absolute;right:0;top:0;bottom:0;width:42%;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr 1fr;gap:3px;overflow:hidden}
+.hero-img-cell{position:relative;overflow:hidden;background:rgba(255,255,255,.04)}
+.hero-img-cell:first-child{grid-row:span 2}
+.img-placeholder{width:100%;height:100%;background:linear-gradient(135deg,rgba(201,168,76,.08),rgba(201,168,76,.03));border:1px solid rgba(201,168,76,.1);position:relative;overflow:hidden;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.img-placeholder img{width:100%;height:100%;object-fit:cover;display:block;position:absolute;inset:0}
+.img-num{font-family:'Cormorant Garamond',serif;font-size:28px;color:rgba(201,168,76,.25);font-weight:300;line-height:1;z-index:1}
+.img-label{font-size:8px;letter-spacing:2px;text-transform:uppercase;color:rgba(201,168,76,.35);text-align:center;padding:0 12px;line-height:1.5;z-index:1}
+.hero-scroll{position:absolute;bottom:28px;left:8%;display:flex;align-items:center;gap:10px;color:rgba(255,255,255,.28);font-size:9px;letter-spacing:2px;text-transform:uppercase}
+.scroll-line{width:44px;height:1px;background:linear-gradient(to right,rgba(201,168,76,.5),transparent)}
+@media(max-width:900px){.hero-visuals{width:35%}}
+@media(max-width:650px){.hero-visuals{display:none}.hero-content{max-width:100%}}
+
+/* ── ABOUT ── */
+#about{background:var(--cream);padding:80px 8%}
+.about-inner{max-width:1300px;margin:0 auto}
+.about-grid{display:grid;grid-template-columns:1fr 1.15fr;gap:72px;align-items:center}
+.about-img-wrap{position:relative}
+.about-main-img{width:100%;aspect-ratio:4/5;overflow:hidden;position:relative}
+.about-main-img .img-placeholder{aspect-ratio:4/5;height:100%}
+.about-badge{position:absolute;bottom:-16px;right:-16px;background:var(--gold);color:var(--black);padding:20px 22px;text-align:center;z-index:2}
+.about-badge-main{font-family:'Cormorant Garamond',serif;font-size:13px;font-weight:600;letter-spacing:1px;text-transform:uppercase;line-height:1.4}
+.about-badge-sub{font-size:8px;letter-spacing:2px;text-transform:uppercase;margin-top:4px;opacity:.8}
+.section-eyebrow{font-size:10px;letter-spacing:4px;text-transform:uppercase;color:var(--gold);margin-bottom:14px;display:flex;align-items:center;gap:14px}
+.section-eyebrow::before{content:'';width:28px;height:1px;background:var(--gold)}
+.section-title{font-family:'Cormorant Garamond',serif;font-size:clamp(28px,3.8vw,48px);font-weight:300;color:var(--charcoal);line-height:1.15;margin-bottom:24px}
+.about-text p{font-size:14px;line-height:1.9;color:var(--muted);margin-bottom:16px;font-weight:300}
+.about-pillars{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:28px}
+.pillar{padding:16px 18px;border:1px solid var(--border);background:var(--white)}
+.pillar-icon{font-size:18px;margin-bottom:8px}
+.pillar h4{font-size:10px;letter-spacing:2px;text-transform:uppercase;color:var(--charcoal);margin-bottom:5px;font-weight:500}
+.pillar p{font-size:12px;color:var(--muted);line-height:1.7;font-weight:300}
+@media(max-width:900px){.about-grid{grid-template-columns:1fr}.about-main-img{aspect-ratio:16/9}}
+
+/* ── PRODUCTS ── */
+#products{background:var(--white);padding:80px 8%}
+.products-inner{max-width:1300px;margin:0 auto}
+.products-header{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:48px;flex-wrap:wrap;gap:16px}
+.products-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:3px}
+.product-card{position:relative;overflow:hidden;cursor:pointer;background:var(--off-white);display:block}
+.product-card:nth-child(1){grid-column:span 2}
+.product-img{width:100%;aspect-ratio:4/3;overflow:hidden;position:relative}
+.product-card:nth-child(1) .product-img{aspect-ratio:16/7}
+.product-img .img-placeholder{width:100%;height:100%;position:relative}
+.product-img .img-placeholder img{width:100%;height:100%;object-fit:cover;display:block}
+.product-img .img-placeholder::after{content:'';position:absolute;bottom:0;left:0;right:0;height:60%;background:linear-gradient(to top,rgba(15,13,11,.85) 0%,rgba(15,13,11,.5) 50%,transparent 100%);pointer-events:none;z-index:1}
+.product-info{position:absolute;bottom:0;left:0;right:0;padding:20px 22px;z-index:2}
+.product-name{font-family:'Cormorant Garamond',serif;font-size:20px;color:var(--white);font-weight:300;margin-bottom:2px}
+.product-tag{font-size:9px;letter-spacing:2px;text-transform:uppercase;color:rgba(255,255,255,.7);margin-top:4px}
+.product-hover{position:absolute;inset:0;background:rgba(201,168,76,.12);opacity:0;transition:opacity .3s;z-index:1}
+.product-card:hover .product-hover{opacity:1}
+.product-card:hover .product-img .img-placeholder{transform:scale(1.03);transition:transform .5s ease}
+@media(max-width:900px){.products-grid{grid-template-columns:repeat(2,1fr)}.product-card:nth-child(1){grid-column:span 2}}
+@media(max-width:560px){.products-grid{grid-template-columns:1fr}.product-card:nth-child(1){grid-column:span 1}}
+
+/* ── WHY US ── */
+#why-us{background:var(--black);padding:80px 8%}
+.why-inner{max-width:1300px;margin:0 auto}
+#why-us .section-title{color:var(--white)}
+#why-us .section-eyebrow{color:var(--gold)}
+.why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;margin-top:48px;border:1px solid rgba(201,168,76,.1)}
+.why-item{padding:34px 28px;border:1px solid rgba(201,168,76,.06);transition:background .35s}
+.why-item:hover{background:rgba(201,168,76,.05)}
+.why-num{font-family:'Cormorant Garamond',serif;font-size:40px;color:rgba(201,168,76,.16);margin-bottom:12px;font-weight:300;line-height:1}
+.why-title{font-size:10px;letter-spacing:2px;text-transform:uppercase;color:var(--gold);margin-bottom:10px;font-weight:500}
+.why-desc{font-size:13px;color:rgba(255,255,255,.4);line-height:1.8;font-weight:300}
+@media(max-width:800px){.why-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:500px){.why-grid{grid-template-columns:1fr}}
+
+/* ── IIJS ── */
+#iijs{background:var(--black);padding:80px 8%}
+.iijs-inner{max-width:1300px;margin:0 auto}
+#iijs .section-eyebrow{color:var(--gold)}
+#iijs .section-title{color:var(--white)}
+.iijs-sub{font-size:13px;color:rgba(255,255,255,.38);font-weight:300;letter-spacing:.3px;margin-bottom:48px;line-height:1.7;max-width:540px}
+.iijs-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:3px}
+.iijs-grid .iijs-item:nth-child(1){grid-column:span 2;grid-row:span 2}
+.iijs-grid .iijs-item:nth-child(5){grid-column:span 2}
+.iijs-item{position:relative;overflow:hidden;cursor:pointer;background:rgba(255,255,255,.03)}
+.iijs-item .iijs-ph{width:100%;height:100%;min-height:220px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;border:1px solid rgba(201,168,76,.1);position:relative;overflow:hidden;transition:border-color .35s}
+.iijs-item:nth-child(1) .iijs-ph{min-height:443px}
+.iijs-item:nth-child(5) .iijs-ph{min-height:220px}
+.iijs-item .iijs-ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;transition:transform .55s ease}
+.iijs-item:hover .iijs-ph img{transform:scale(1.06)}
+.iijs-item .iijs-ph::after{content:'';position:absolute;inset:0;background:linear-gradient(to top,rgba(15,13,11,.62) 0%,transparent 55%);z-index:1;pointer-events:none}
+.iijs-overlay{position:absolute;bottom:0;left:0;right:0;padding:14px 16px;z-index:2;opacity:0;transform:translateY(6px);transition:all .3s}
+.iijs-item:hover .iijs-overlay{opacity:1;transform:none}
+.iijs-overlay-label{font-size:9px;letter-spacing:2px;text-transform:uppercase;color:var(--gold)}
+.iijs-ph-icon{font-size:26px;color:rgba(201,168,76,.2);line-height:1;position:relative;z-index:1}
+.iijs-ph-text{font-size:9px;letter-spacing:2px;text-transform:uppercase;color:rgba(201,168,76,.28);text-align:center;padding:0 12px;line-height:1.6;position:relative;z-index:1}
+.iijs-badge{display:inline-flex;align-items:center;gap:8px;background:rgba(201,168,76,.1);border:1px solid rgba(201,168,76,.2);color:var(--gold);font-size:9px;letter-spacing:2px;text-transform:uppercase;padding:8px 16px;margin-bottom:32px}
+.iijs-badge::before{content:'';width:5px;height:5px;background:var(--gold);border-radius:50%;animation:pulse-dot 2s ease-in-out infinite}
+@keyframes pulse-dot{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.4;transform:scale(.7)}}
+@media(max-width:900px){.iijs-grid{grid-template-columns:repeat(2,1fr)}.iijs-item:nth-child(1){grid-column:span 2;grid-row:span 1}.iijs-item:nth-child(1) .iijs-ph{min-height:260px}.iijs-item:nth-child(5){grid-column:span 2}}
+@media(max-width:500px){.iijs-grid{grid-template-columns:1fr}.iijs-item:nth-child(1),.iijs-item:nth-child(5){grid-column:span 1}}
+
+/* ── GALLERY ── */
+#gallery{background:var(--off-white);padding:80px 8%}
+.gallery-inner{max-width:1300px;margin:0 auto}
+.gallery-filters{display:flex;gap:8px;margin-bottom:32px;flex-wrap:wrap}
+.filter-btn{background:none;border:1px solid var(--border);color:var(--muted);font-family:'Jost',sans-serif;font-size:10px;letter-spacing:2px;text-transform:uppercase;padding:8px 16px;cursor:pointer;transition:all .3s}
+.filter-btn.active,.filter-btn:hover{background:var(--gold);border-color:var(--gold);color:var(--black)}
+.gallery-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:3px}
+.gallery-item{position:relative;overflow:hidden;cursor:pointer;aspect-ratio:1;background:var(--off-white)}
+.gallery-item .img-placeholder{height:100%;transition:transform .5s ease}
+.gallery-item:hover .img-placeholder{transform:scale(1.07)}
+.gallery-overlay{position:absolute;inset:0;background:rgba(15,13,11,.5);opacity:0;transition:opacity .3s;display:flex;align-items:center;justify-content:center;color:white;font-size:22px;z-index:2}
+.gallery-item:hover .gallery-overlay{opacity:1}
+@media(max-width:800px){.gallery-grid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:500px){.gallery-grid{grid-template-columns:repeat(2,1fr)}}
+
+/* ── LIGHTBOX ── */
+#lightbox{display:none;position:fixed;inset:0;background:rgba(0,0,0,.96);z-index:2000;align-items:center;justify-content:center}
+#lightbox.open{display:flex}
+.lb-inner{position:relative;max-width:90vw}
+.lb-close{position:absolute;top:-38px;right:0;color:rgba(255,255,255,.6);font-size:26px;cursor:pointer;background:none;border:none;transition:color .2s}
+.lb-close:hover{color:var(--gold)}
+.lb-nav{position:absolute;top:50%;transform:translateY(-50%);background:rgba(0,0,0,.5);border:1px solid rgba(201,168,76,.3);color:var(--gold);font-size:20px;padding:10px 14px;cursor:pointer;transition:all .3s;z-index:1}
+.lb-nav:hover{background:rgba(201,168,76,.15)}
+.lb-prev{left:-52px}.lb-next{right:-52px}
+.lb-img{width:400px;height:400px;display:flex;align-items:center;justify-content:center}
+.lb-img .img-placeholder{width:100%;height:100%}
+.lb-cap{text-align:center;margin-top:12px;font-family:'Cormorant Garamond',serif;font-size:18px;color:rgba(255,255,255,.65)}
+
+/* ── TESTIMONIALS ── */
+#testimonials{background:var(--white);padding:80px 8%}
+.testi-inner{max-width:1300px;margin:0 auto}
+.testi-wrap{overflow:hidden;margin-top:48px}
+.testi-track{display:flex;transition:transform .7s cubic-bezier(.4,0,.2,1)}
+.testimonial{min-width:100%;padding:0 6%}
+.testi-quote{font-family:'Cormorant Garamond',serif;font-size:clamp(17px,2.2vw,24px);font-weight:300;font-style:italic;color:var(--charcoal);line-height:1.8;margin-bottom:32px}
+.testi-quote::before{content:'\201C';font-size:72px;color:var(--gold);line-height:0;vertical-align:-.45em;margin-right:6px}
+.testi-author{display:flex;align-items:center;gap:14px}
+.author-av{width:46px;height:46px;border-radius:50%;background:var(--gold);display:flex;align-items:center;justify-content:center;font-family:'Cormorant Garamond',serif;font-size:17px;color:var(--black);font-weight:600;flex-shrink:0}
+.author-name{font-size:11px;letter-spacing:1.5px;text-transform:uppercase;color:var(--charcoal);font-weight:500}
+.author-role{font-size:12px;color:var(--muted);font-weight:300;margin-top:2px}
+.testi-nav{display:flex;gap:8px;margin-top:36px}
+.testi-dot{width:22px;height:2px;background:var(--border);border:none;cursor:pointer;transition:all .3s;padding:0}
+.testi-dot.active{background:var(--gold);width:40px}
+
+/* ── CONTACT ── */
+#contact{background:var(--charcoal);padding:80px 8%}
+.contact-inner{max-width:1300px;margin:0 auto}
+#contact .section-title{color:var(--white)}
+.contact-grid{display:grid;grid-template-columns:1fr 1.4fr;gap:72px;margin-top:48px}
+.contact-info h3{font-family:'Cormorant Garamond',serif;font-size:22px;color:var(--gold);font-weight:300;margin-bottom:14px}
+.contact-info p{font-size:14px;color:rgba(255,255,255,.46);line-height:1.85;font-weight:300;margin-bottom:28px}
+.ci-item{display:flex;align-items:flex-start;gap:14px;margin-bottom:18px}
+.ci-icon{width:34px;height:34px;border:1px solid rgba(201,168,76,.28);display:flex;align-items:center;justify-content:center;flex-shrink:0;color:var(--gold);font-size:14px;margin-top:2px}
+.ci-val{font-size:13px;color:rgba(255,255,255,.58);line-height:1.6}
+.ci-lbl{font-size:9px;letter-spacing:1.5px;text-transform:uppercase;color:rgba(255,255,255,.28);margin-bottom:2px}
+.wa-btn{display:inline-flex;align-items:center;gap:10px;background:#25D366;color:white;font-family:'Jost',sans-serif;font-size:11px;letter-spacing:1.5px;text-transform:uppercase;padding:13px 24px;border:none;cursor:pointer;margin-top:20px;transition:all .3s;font-weight:500}
+.wa-btn:hover{background:#1da855;transform:translateY(-2px)}
+.form-group{margin-bottom:14px}
+.form-label{display:block;font-size:9px;letter-spacing:2px;text-transform:uppercase;color:rgba(255,255,255,.38);margin-bottom:7px}
+.form-input,.form-textarea{width:100%;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);color:var(--white);font-family:'Jost',sans-serif;font-size:13px;padding:13px 15px;outline:none;transition:border-color .3s;font-weight:300}
+.form-input:focus,.form-textarea:focus{border-color:var(--gold)}
+.form-input::placeholder,.form-textarea::placeholder{color:rgba(255,255,255,.22)}
+.form-textarea{resize:vertical;min-height:100px}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.submit-btn{width:100%;background:var(--gold);color:var(--black);font-family:'Jost',sans-serif;font-size:11px;letter-spacing:3px;text-transform:uppercase;padding:16px;border:none;cursor:pointer;font-weight:500;transition:all .35s;margin-top:4px}
+.submit-btn:hover{background:var(--gold-light);transform:translateY(-2px)}
+.form-note{font-size:10px;color:rgba(255,255,255,.25);margin-top:10px;letter-spacing:.5px}
+@media(max-width:900px){.contact-grid{grid-template-columns:1fr}.form-row{grid-template-columns:1fr}}
+
+/* ── MAP / VISIT ── */
+#visit{background:var(--white);padding:80px 8%}
+.visit-inner{max-width:1300px;margin:0 auto}
+.visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;margin-top:48px}
+.map-box{width:100%;height:360px;background:var(--off-white);border:1px solid var(--border);display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
+.map-grid-bg{position:absolute;inset:0;opacity:.07;background:repeating-linear-gradient(0deg,transparent,transparent 39px,var(--border) 39px,var(--border) 40px),repeating-linear-gradient(90deg,transparent,transparent 39px,var(--border) 39px,var(--border) 40px)}
+.map-content{position:relative;z-index:1;text-align:center}
+.ct-item{display:flex;align-items:flex-start;gap:14px;margin-bottom:20px}
+.ct-icon{width:34px;height:34px;border:1px solid var(--border);display:flex;align-items:center;justify-content:center;flex-shrink:0;color:var(--gold);font-size:14px;margin-top:2px}
+.ct-lbl{font-size:9px;letter-spacing:1.5px;text-transform:uppercase;color:var(--muted);margin-bottom:3px}
+.ct-val{font-size:14px;color:var(--text)}
+.social-row{display:flex;gap:10px;margin-top:6px}
+.social-btn{width:36px;height:36px;border:1px solid var(--border);display:flex;align-items:center;justify-content:center;color:var(--muted);font-size:14px;cursor:pointer;transition:all .3s;text-decoration:none}
+.social-btn:hover{border-color:var(--gold);color:var(--gold)}
+@media(max-width:900px){.visit-grid{grid-template-columns:1fr}}
+
+/* ── FOOTER ── */
+footer{background:var(--black);border-top:1px solid rgba(201,168,76,.14);padding:52px 8% 28px}
+.footer-top{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:40px;margin-bottom:36px}
+.footer-brand-name{font-family:'Cormorant Garamond',serif;font-size:22px;color:var(--gold);letter-spacing:3px;font-weight:600}
+.footer-brand-name span{color:var(--white)}
+.footer-tagline{font-size:9px;letter-spacing:3px;text-transform:uppercase;color:rgba(201,168,76,.45);margin-top:3px;margin-bottom:12px}
+.footer-desc{font-size:12px;color:rgba(255,255,255,.3);line-height:1.8;font-weight:300}
+.footer-col h5{font-size:10px;letter-spacing:2.5px;text-transform:uppercase;color:var(--gold);margin-bottom:16px;font-weight:500}
+.footer-col a{display:block;font-size:12px;color:rgba(255,255,255,.35);text-decoration:none;margin-bottom:9px;cursor:pointer;transition:color .3s;font-weight:300}
+.footer-col a:hover{color:var(--gold)}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.05);padding-top:20px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px}
+.footer-bottom p{font-size:11px;color:rgba(255,255,255,.2)}
+@media(max-width:900px){.footer-top{grid-template-columns:1fr 1fr}}
+@media(max-width:500px){.footer-top{grid-template-columns:1fr}}
+
+/* ── ADMIN LOGIN ── */
+#admin-login{display:flex;visibility:hidden;opacity:0;pointer-events:none;position:fixed;inset:0;z-index:4000;background:rgba(0,0,0,.97);align-items:center;justify-content:center;transition:opacity .25s}
+#admin-login.open{visibility:visible;opacity:1;pointer-events:all}
+.login-box{background:#141210;border:1px solid rgba(201,168,76,.22);padding:44px;width:340px;text-align:center}
+.login-box h2{font-family:'Cormorant Garamond',serif;font-size:26px;color:var(--white);font-weight:300;margin-bottom:6px}
+.login-box p{font-size:11px;color:rgba(255,255,255,.3);margin-bottom:28px;letter-spacing:1px}
+.login-input{width:100%;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);color:var(--white);font-family:'Jost',sans-serif;font-size:14px;padding:13px 15px;margin-bottom:10px;outline:none}
+.login-input:focus{border-color:var(--gold)}
+.login-err{font-size:11px;color:#e55;margin-bottom:10px;display:none}
+.admin-btn{background:var(--gold);color:var(--black);font-family:'Jost',sans-serif;font-size:11px;letter-spacing:2.5px;text-transform:uppercase;padding:13px 32px;border:none;cursor:pointer;font-weight:500;transition:all .35s;width:100%}
+.admin-btn:hover{background:var(--gold-light);transform:translateY(-2px)}
+
+/* ── ADMIN PANEL ── */
+#admin-panel{display:flex;visibility:hidden;opacity:0;pointer-events:none;position:fixed;inset:0;z-index:3000;background:#0F0D0B;overflow:hidden;transition:opacity .25s}
+#admin-panel.open{visibility:visible;opacity:1;pointer-events:all}
+.admin-sidebar{width:230px;flex-shrink:0;background:#141210;border-right:1px solid rgba(201,168,76,.1);display:flex;flex-direction:column;overflow-y:auto}
+.admin-logo-wrap{padding:22px 22px 20px}
+.admin-logo-wrap p{font-size:9px;color:rgba(255,255,255,.28);letter-spacing:1.5px;text-transform:uppercase;margin-top:4px}
+.admin-nav a{display:flex;align-items:center;gap:11px;padding:12px 22px;color:rgba(255,255,255,.42);font-size:12px;cursor:pointer;transition:all .3s;border-left:2px solid transparent;text-decoration:none}
+.admin-nav a:hover,.admin-nav a.active{color:var(--gold);background:rgba(201,168,76,.05);border-left-color:var(--gold)}
+.admin-nav a span{font-size:15px}
+.admin-exit{margin:auto 22px 22px;background:none;border:1px solid rgba(255,255,255,.12);color:rgba(255,255,255,.42);font-family:'Jost',sans-serif;font-size:11px;padding:9px 18px;cursor:pointer;letter-spacing:1px;transition:all .3s}
+.admin-exit:hover{color:var(--gold);border-color:var(--gold)}
+.admin-main{flex:1;overflow-y:auto;padding:32px}
+.admin-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:28px}
+.admin-page-title{font-family:'Cormorant Garamond',serif;font-size:26px;color:var(--white);font-weight:300}
+.admin-sec{display:none}
+.admin-sec.active{display:block}
+.admin-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:14px;margin-bottom:28px}
+.admin-card{background:#1A1714;border:1px solid rgba(201,168,76,.1);padding:20px}
+.admin-card-num{font-family:'Cormorant Garamond',serif;font-size:32px;color:var(--gold);font-weight:300}
+.admin-card-lbl{font-size:9px;letter-spacing:2px;text-transform:uppercase;color:rgba(255,255,255,.3);margin-top:5px}
+.admin-box{background:#1A1714;border:1px solid rgba(201,168,76,.08);padding:20px;margin-bottom:14px}
+.admin-box-title{font-size:10px;letter-spacing:2px;text-transform:uppercase;color:rgba(255,255,255,.3);margin-bottom:14px}
+.atbl{width:100%;border-collapse:collapse;font-size:12px}
+.atbl th{text-align:left;padding:10px 14px;font-size:9px;letter-spacing:1.5px;text-transform:uppercase;color:rgba(255,255,255,.3);border-bottom:1px solid rgba(201,168,76,.08);font-weight:400}
+.atbl td{padding:12px 14px;color:rgba(255,255,255,.55);border-bottom:1px solid rgba(255,255,255,.03)}
+.atbl tr:hover td{background:rgba(201,168,76,.03);color:rgba(255,255,255,.8)}
+.badge{display:inline-block;padding:3px 9px;font-size:8px;letter-spacing:1px;text-transform:uppercase}
+.badge-new{background:rgba(201,168,76,.14);color:var(--gold)}
+.badge-read{background:rgba(255,255,255,.04);color:rgba(255,255,255,.3)}
+.abtn{background:var(--gold);color:var(--black);font-family:'Jost',sans-serif;font-size:10px;letter-spacing:1.5px;text-transform:uppercase;padding:7px 14px;border:none;cursor:pointer;font-weight:500;transition:all .3s}
+.abtn:hover{background:var(--gold-light)}
+.abtn-danger{background:rgba(220,53,69,.12);color:#dc3545;border:1px solid rgba(220,53,69,.18)}
+.upload-zone{border:1px dashed rgba(201,168,76,.28);padding:40px;text-align:center;cursor:pointer;transition:all .3s;margin-bottom:20px}
+.upload-zone:hover{border-color:var(--gold);background:rgba(201,168,76,.03)}
+.upload-zone p{color:rgba(255,255,255,.35);font-size:12px;font-weight:300}
+.upload-zone strong{color:var(--gold);display:block;font-size:14px;margin-bottom:6px}
+.ainput,.aselect{width:100%;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.09);color:var(--white);font-family:'Jost',sans-serif;font-size:12px;padding:11px 13px;outline:none;margin-bottom:10px;transition:border-color .3s}
+.ainput:focus,.aselect:focus{border-color:var(--gold)}
+.aselect option{background:#1A1714}
+.photo-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:8px;margin-top:14px}
+.photo-thumb{position:relative;aspect-ratio:1;overflow:hidden;background:rgba(201,168,76,.08)}
+.photo-thumb-actions{position:absolute;inset:0;background:rgba(0,0,0,.7);display:flex;align-items:center;justify-content:center;gap:6px;opacity:0;transition:opacity .3s}
+.photo-thumb:hover .photo-thumb-actions{opacity:1}
+.chart-bars{display:flex;align-items:flex-end;gap:6px;height:120px;margin-top:14px}
+.cbar-wrap{flex:1;display:flex;flex-direction:column;align-items:center;gap:5px}
+.cbar{width:100%;background:linear-gradient(to top,var(--gold-dark),var(--gold));min-height:3px}
+.cbar-lbl{font-size:8px;color:rgba(255,255,255,.28);letter-spacing:1px}
+
+/* ── TOAST ── */
+#toast{position:fixed;bottom:28px;right:28px;z-index:5000;background:var(--gold);color:var(--black);padding:13px 22px;font-size:12px;letter-spacing:1px;font-weight:500;transform:translateY(70px);opacity:0;transition:all .4s;pointer-events:none;max-width:320px}
+#toast.show{transform:translateY(0);opacity:1}
+
+/* ── REVEAL ── */
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .65s ease,transform .65s ease}
+.reveal.visible{opacity:1;transform:translateY(0)}
+.d1{transition-delay:.1s}.d2{transition-delay:.2s}.d3{transition-delay:.3s}.d4{transition-delay:.4s}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="nav">
+  <div class="nav-inner">
+    <a class="nav-logo" href="#hero">K.C.<span> Craft</span><small>Fine Jewellery Chains · Est. 2006</small></a>
+    <ul class="nav-links">
+      <li><a onclick="goTo('about')">About</a></li>
+      <li><a onclick="goTo('products')">Products</a></li>
+      <li><a onclick="goTo('gallery')">Gallery</a></li>
+      <li><a onclick="goTo('iijs')">IIJS</a></li>
+      <li><a onclick="goTo('testimonials')">Clients</a></li>
+      <li><a onclick="goTo('contact')">Contact</a></li>
+    </ul>
+    <button class="nav-cta" onclick="goTo('contact')">Contact Us</button>
+    <div class="hamburger" onclick="toggleMenu()"><span></span><span></span><span></span></div>
+  </div>
+</nav>
+<div id="mobile-menu">
+  <a onclick="goTo('about')">About</a>
+  <a onclick="goTo('products')">Products</a>
+  <a onclick="goTo('gallery')">Gallery</a>
+  <a onclick="goTo('iijs')">IIJS</a>
+  <a onclick="goTo('testimonials')">Clients</a>
+  <a onclick="goTo('contact')">Contact Us</a>
+  <a onclick="openAdminLogin()">Admin Panel</a>
+</div>
+
+<!-- HERO -->
+<div id="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-particles" id="particles"></div>
+  <div class="hero-content">
+    <div class="hero-est">Est. 2006 · Mumbai, India</div>
+    <h1 class="hero-h1">Affordable<br><em>Everyday Gold Jewellery</em></h1>
+    <p class="hero-sub">India's premier jewellery manufacturer specializing in ultra-lightweight jewellery. Precision-engineered gold and silver pieces for retailers and wholesalers worldwide.</p>
+    <div class="hero-btns">
+      <button class="btn-gold" onclick="goTo('contact')">Contact Us</button>
+      <button class="btn-outline" onclick="goTo('products')">View Products</button>
+    </div>
+  </div>
+  <div class="hero-visuals">
+    <div class="hero-img-cell"><div class="img-placeholder" id="hero-img-1"><div class="img-num">1</div><div class="img-label">Premium Collection</div></div></div>
+    <div class="hero-img-cell"><div class="img-placeholder" id="hero-img-2"><div class="img-num">2</div><div class="img-label">Designer Kada Collection</div></div></div>
+    <div class="hero-img-cell"><div class="img-placeholder" id="hero-img-3"><div class="img-num">3</div><div class="img-label">Elegant Bracelet Collection</div></div></div>
+    <div class="hero-img-cell"><div class="img-placeholder" id="hero-img-4"><div class="img-num">4</div><div class="img-label">Lightweight Chain Collection</div></div></div>
+  </div>
+  <div class="hero-scroll"><div class="scroll-line"></div><span>Explore</span></div>
+</div>
+
+<!-- ABOUT -->
+<div id="about" style="background:var(--cream);padding:80px 8%">
+  <div class="about-inner">
+    <div class="about-grid">
+      <div class="about-img-wrap reveal">
+        <div class="about-main-img">
+          <div class="img-placeholder" id="about-img"><div class="img-num">5</div><div class="img-label">Fine Ring Collection</div></div>
+        </div>
+        <div class="about-badge">
+          <div class="about-badge-main">GJC<br>Member</div>
+          <div class="about-badge-sub">Life + Platinium</div>
+        </div>
+      </div>
+      <div class="reveal d1">
+        <div class="section-eyebrow">Our Story</div>
+        <h2 class="section-title">Crafted with<br>Engineering.</h2>
+        <div class="about-text">
+          <p>K.C. Craft was established in 2006 in Mumbai by Sanjeev K. Jain (B.E. Mech), bringing an engineering mindset to fine jewellery manufacturing. Our mechanical expertise enables us to produce ultra-lightweight jewellery with exceptional precision and finish.</p>
+          <p>We specialize exclusively in fine jewellery chains and lightweight pieces — gold and silver — serving retailers, wholesalers, and exporters across India and internationally. Every piece reflects our commitment to engineering excellence and contemporary design.</p>
+          <p>As proud GJC Life Members and Platinium Members, and exhibitors at IIJS for the last 20 years, K.C. Craft is a name trusted by jewellery businesses worldwide.</p>
+        </div>
+        <div class="about-pillars">
+          <div class="pillar"><div class="pillar-icon">⬡</div><h4>BIS Hallmarked</h4><p>All gold jewellery BIS certified for guaranteed purity.</p></div>
+          <div class="pillar"><div class="pillar-icon">◎</div><h4>Ultra-Lightweight</h4><p>Engineering-driven designs that minimize weight without compromising elegance.</p></div>
+          <div class="pillar"><div class="pillar-icon">◈</div><h4>925 Silver</h4><p>Certified sterling silver with purity guaranteed on every piece.</p></div>
+          <div class="pillar"><div class="pillar-icon">⬦</div><h4>Export Ready</h4><p>GSTIN, IEC, and full export documentation for global orders.</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- PRODUCTS -->
+<div id="products" style="background:var(--white);padding:80px 8%">
+  <div class="products-inner">
+    <div class="products-header reveal">
+      <div>
+        <div class="section-eyebrow">What We Make</div>
+        <h2 class="section-title" style="margin-bottom:0">Our Products</h2>
+      </div>
+      <p style="font-size:13px;color:var(--muted);max-width:320px;text-align:right;font-weight:300;line-height:1.7">Ultra-lightweight precision jewellery crafted for retailers, wholesalers and exporters worldwide.</p>
+    </div>
+    <div class="products-grid reveal d1">
+      <div class="product-card" onclick="goToGalleryCategory('necklaces')">
+        <div class="product-img"><div class="img-placeholder" id="prod-img-1"><div class="img-num">1</div><div class="img-label">Necklaces</div></div></div>
+        <div class="product-info"><div class="product-name">Necklaces</div><div class="product-tag">Ultra-lightweight · Gold & Silver · Contemporary Designs</div></div>
+        <div class="product-hover"></div>
+      </div>
+      <div class="product-card" onclick="goToGalleryCategory('kadas')">
+        <div class="product-img"><div class="img-placeholder" id="prod-img-2"><div class="img-num">2</div><div class="img-label">Kadas</div></div></div>
+        <div class="product-info"><div class="product-name">Kadas</div><div class="product-tag">Precision Engineered · Bold Designs</div></div>
+        <div class="product-hover"></div>
+      </div>
+      <div class="product-card" onclick="goToGalleryCategory('bracelets')">
+        <div class="product-img"><div class="img-placeholder" id="prod-img-3"><div class="img-num">3</div><div class="img-label">Bracelets</div></div></div>
+        <div class="product-info"><div class="product-name">Bracelets</div><div class="product-tag">Lightweight · Fine Finish · Everyday Wear</div></div>
+        <div class="product-hover"></div>
+      </div>
+      <div class="product-card" onclick="goToGalleryCategory('chains')">
+        <div class="product-img"><div class="img-placeholder" id="prod-img-4"><div class="img-num">4</div><div class="img-label">Chains</div></div></div>
+        <div class="product-info"><div class="product-name">Chains</div><div class="product-tag">Figaro · Franco · Rope · Box · Singapore</div></div>
+        <div class="product-hover"></div>
+      </div>
+      <div class="product-card" onclick="goToGalleryCategory('rings')">
+        <div class="product-img"><div class="img-placeholder" id="prod-img-5"><div class="img-num">5</div><div class="img-label">Gents Rings</div></div></div>
+        <div class="product-info"><div class="product-name">Gents Rings</div><div class="product-tag">Bold · Precision-set · Gold & Silver</div></div>
+        <div class="product-hover"></div>
+      </div>
+      <div class="product-card" onclick="goToGalleryCategory('rings')">
+        <div class="product-img"><div class="img-placeholder" id="prod-img-6"><div class="img-num">6</div><div class="img-label">Ladies Rings</div></div></div>
+        <div class="product-info"><div class="product-name">Ladies Rings</div><div class="product-tag">Delicate · Lightweight · Contemporary</div></div>
+        <div class="product-hover"></div>
+      </div>
+      <div class="product-card" onclick="goToGalleryCategory('bangles')">
+        <div class="product-img"><div class="img-placeholder" id="prod-img-7"><div class="img-num">7</div><div class="img-label">Bangles</div></div></div>
+        <div class="product-info"><div class="product-name">Bangles</div><div class="product-tag">Traditional & Modern · Ultra-lightweight</div></div>
+        <div class="product-hover"></div>
+      </div>
+      <div class="product-card" onclick="goToGalleryCategory('tops')">
+        <div class="product-img"><div class="img-placeholder" id="prod-img-8"><div class="img-num">8</div><div class="img-label">Tops</div></div></div>
+        <div class="product-info"><div class="product-name">Tops</div><div class="product-tag">Stylish · Everyday · Fine Finish</div></div>
+        <div class="product-hover"></div>
+      </div>
+      <div class="product-card" onclick="goToGalleryCategory('bali')">
+        <div class="product-img"><div class="img-placeholder" id="prod-img-9"><div class="img-num">9</div><div class="img-label">Bali</div></div></div>
+        <div class="product-info"><div class="product-name">Bali</div><div class="product-tag">Elegant · Lightweight · Classic & Modern</div></div>
+        <div class="product-hover"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- WHY US -->
+<div id="why-us" style="background:var(--black);padding:80px 8%">
+  <div class="why-inner">
+    <div class="reveal">
+      <div class="section-eyebrow" style="color:var(--gold)">Why K.C. Craft</div>
+      <h2 class="section-title" style="color:var(--white)">Manufacturing<br>Without Compromise</h2>
+    </div>
+    <div class="why-grid reveal d1">
+      <div class="why-item"><div class="why-num">01</div><div class="why-title">Chain Specialists</div><div class="why-desc">Exclusively fine jewellery chain and lightweight piece manufacturers — giving us unmatched depth of expertise in every design and finish.</div></div>
+      <div class="why-item"><div class="why-num">02</div><div class="why-title">Engineering Expertise</div><div class="why-desc">Engineering expertise in metal forming and finishing — led by Sanjeev K. Jain, B.E. Mech — ensures precision and consistency across every batch.</div></div>
+      <div class="why-item"><div class="why-num">03</div><div class="why-title">Ultra-Lightweight Design</div><div class="why-desc">Our signature engineering-driven approach produces pieces that are lighter than market standard without sacrificing strength or elegance.</div></div>
+      <div class="why-item"><div class="why-num">04</div><div class="why-title">20 Years at IIJS</div><div class="why-desc">Showcasing our products at IIJS — India's largest jewellery show — for the last 20 years. A testament to our standing in the industry.</div></div>
+      <div class="why-item"><div class="why-num">05</div><div class="why-title">Trusted Across the Globe</div><div class="why-desc">Trusted by retailers, wholesalers, and exporters across India and international markets for quality, reliability, and consistent supply.</div></div>
+      <div class="why-item"><div class="why-num">06</div><div class="why-title">Export Compliant</div><div class="why-desc">Full GSTIN, IEC code, and export documentation. Seamless international shipping with insurance support on every order.</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- IIJS -->
+<div id="iijs" style="background:var(--black);padding:80px 8%">
+  <div class="iijs-inner">
+    <div class="reveal">
+      <div class="iijs-badge">20 Years at IIJS · India International Jewellery Show</div>
+      <div class="section-eyebrow" style="color:var(--gold)">Our Presence</div>
+      <h2 class="section-title">K.C. Craft at IIJS</h2>
+      <p class="iijs-sub">For two decades, we have proudly exhibited at IIJS — India's largest and most prestigious jewellery trade fair. A platform where we meet our partners, showcase our craftsmanship, and reaffirm our place in the industry.</p>
+    </div>
+    <div class="iijs-grid reveal d1">
+      <div class="iijs-item"><div class="iijs-ph" id="iijs-ph-1"><div class="iijs-ph-icon">📸</div><div class="iijs-ph-text">Team at Stall<br>Add Photo</div></div><div class="iijs-overlay"><div class="iijs-overlay-label">IIJS · Mumbai</div></div></div>
+      <div class="iijs-item"><div class="iijs-ph" id="iijs-ph-2"><div class="iijs-ph-icon">📸</div><div class="iijs-ph-text">Stall Setup<br>Add Photo</div></div><div class="iijs-overlay"><div class="iijs-overlay-label">Our Stall</div></div></div>
+      <div class="iijs-item"><div class="iijs-ph" id="iijs-ph-3"><div class="iijs-ph-icon">📸</div><div class="iijs-ph-text">With Clients<br>Add Photo</div></div><div class="iijs-overlay"><div class="iijs-overlay-label">With Partners</div></div></div>
+      <div class="iijs-item"><div class="iijs-ph" id="iijs-ph-4"><div class="iijs-ph-icon">📸</div><div class="iijs-ph-text">Team Moment<br>Add Photo</div></div><div class="iijs-overlay"><div class="iijs-overlay-label">The Team</div></div></div>
+      <div class="iijs-item"><div class="iijs-ph" id="iijs-ph-5"><div class="iijs-ph-icon">📸</div><div class="iijs-ph-text">Full Team · IIJS<br>Add Photo</div></div><div class="iijs-overlay"><div class="iijs-overlay-label">Full Team</div></div></div>
+      <div class="iijs-item"><div class="iijs-ph" id="iijs-ph-6"><div class="iijs-ph-icon">📸</div><div class="iijs-ph-text">Display Collection<br>Add Photo</div></div><div class="iijs-overlay"><div class="iijs-overlay-label">Collection Display</div></div></div>
+    </div>
+  </div>
+</div>
+
+<!-- GALLERY -->
+<div id="gallery" style="background:var(--off-white);padding:80px 8%">
+  <div class="gallery-inner">
+    <div class="reveal"><div class="section-eyebrow">Our Work</div><h2 class="section-title">Gallery</h2></div>
+    <div class="gallery-filters reveal d1" id="gallery-filters"></div>
+    <div class="gallery-grid reveal d2" id="gallery-grid"></div>
+  </div>
+</div>
+
+<!-- TESTIMONIALS -->
+<div id="testimonials" style="background:var(--white);padding:80px 8%">
+  <div class="testi-inner">
+    <div class="reveal" style="text-align:center;max-width:600px;margin:0 auto">
+      <div class="section-eyebrow" style="justify-content:center">Client Voices</div>
+      <h2 class="section-title">Trusted Across the Globe</h2>
+    </div>
+    <div class="testi-wrap reveal d1">
+      <div class="testi-track" id="testi-track">
+        <div class="testimonial"><p class="testi-quote">K.C. Craft has been our manufacturing partner for many years. The ultra-lightweight pieces they produce are exceptional — our customers love the quality and the price point is very competitive. Their delivery is always on time and the consistency across batches is remarkable.</p><div class="testi-author"><div class="author-av">AO</div><div><div class="author-name">Ajit Omer</div><div class="author-role">Mukesh Chandra and Sons — Kanpur</div></div></div></div>
+        <div class="testimonial"><p class="testi-quote">We have been sourcing from K.C. Craft for years and their hallmarking standards and export documentation process are excellent. The lightweight jewellery range they offer is unmatched in the market — beautifully finished and very well priced for the B2B segment.</p><div class="testi-author"><div class="author-av">BS</div><div><div class="author-name">Bharat Shah</div><div class="author-role">Mahalaxmi Jewellers — Mumbai</div></div></div></div>
+        <div class="testimonial"><p class="testi-quote">Sanjeev bhai's engineering background really shows in the chain quality. The finish, the weight, the strength — every parameter is better than the competition. We have been associated with K.C. Craft for over a decade and would not go elsewhere.</p><div class="testi-author"><div class="author-av">SG</div><div><div class="author-name">Shrikant Gattani</div><div class="author-role">Shree Balaji Chains — Mumbai</div></div></div></div>
+      </div>
+      <div class="testi-nav" id="testi-dots"></div>
+    </div>
+  </div>
+</div>
+
+<!-- CONTACT -->
+<div id="contact" style="background:var(--charcoal);padding:80px 8%">
+  <div class="contact-inner">
+    <div class="reveal" style="text-align:center;max-width:560px;margin:0 auto 0">
+      <div class="section-eyebrow" style="justify-content:center">Get in Touch</div>
+      <h2 class="section-title">Contact Us</h2>
+    </div>
+    <div class="contact-grid">
+      <div class="reveal">
+        <h3 style="font-family:'Cormorant Garamond',serif;font-size:22px;color:var(--gold);font-weight:300;margin-bottom:14px">We'd Love to Hear from You</h3>
+        <p style="font-size:14px;color:rgba(255,255,255,.44);line-height:1.85;font-weight:300;margin-bottom:28px">Fill out the form and our team will get back to you within 24 hours. All enquiries are recorded securely for prompt follow-up.</p>
+        <div class="ci-item"><div class="ci-icon">✉</div><div><div class="ci-lbl">Email</div><div class="ci-val">preci4@rediffmail.com</div></div></div>
+        <div class="ci-item"><div class="ci-icon">☎</div><div><div class="ci-lbl">Phone / WhatsApp</div><div class="ci-val">+91 9096980670<br>+91 9370908987<br>+91 9987642732</div></div></div>
+        <div class="ci-item"><div class="ci-icon">⌖</div><div><div class="ci-lbl">Address</div><div class="ci-val">101, Manish Ind. Est. 3,<br>Navghar, Mumbai 401 210</div></div></div>
+        <div class="ci-item"><div class="ci-icon">🌐</div><div><div class="ci-lbl">Website</div><div class="ci-val"><a href="http://www.kccraft.in" target="_blank" style="color:var(--gold);text-decoration:none">www.kccraft.in</a></div></div></div>
+        <button class="wa-btn" onclick="openWA()"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg> Chat on WhatsApp</button>
+      </div>
+      <form class="reveal d1" id="contact-form" onsubmit="submitForm(event)">
+        <div class="form-row"><div class="form-group"><label class="form-label">Your Name *</label><input class="form-input" type="text" id="f-name" required placeholder="Full name"></div><div class="form-group"><label class="form-label">Contact Number *</label><input class="form-input" type="tel" id="f-phone" required placeholder="+91 or international"></div></div>
+        <div class="form-group"><label class="form-label">Email Address</label><input class="form-input" type="email" id="f-email" placeholder="your@email.com"></div>
+        <div class="form-group"><label class="form-label">Company Name</label><input class="form-input" type="text" id="f-company" placeholder="Your business name (if applicable)"></div>
+        <div class="form-group"><label class="form-label">Requirement / Message *</label><textarea class="form-textarea" id="f-message" required placeholder="Tell us about your jewellery requirements — product type, quantity, design preferences..."></textarea></div>
+        <button type="submit" class="submit-btn" id="submit-btn">Send Message →</button>
+        <p class="form-note">✓ Your enquiry is saved automatically with date and timestamp for prompt follow-up.</p>
+      </form>
+    </div>
+  </div>
+</div>
+
+<!-- VISIT / MAP -->
+<div id="visit" style="background:var(--white);padding:80px 8%">
+  <div class="visit-inner">
+    <div class="reveal"><div class="section-eyebrow">Find Us</div><h2 class="section-title">Visit Us</h2></div>
+    <div class="visit-grid">
+      <div class="reveal"><div class="map-box"><div class="map-grid-bg"></div><div class="map-content"><div style="font-size:36px;margin-bottom:10px">📍</div><div style="font-family:'Cormorant Garamond',serif;font-size:20px;color:var(--charcoal);font-weight:300">K.C. Craft</div><div style="font-size:13px;color:var(--muted);margin-top:8px;line-height:1.7">101, Manish Ind. Est. 3,<br>Navghar, Mumbai 401 210</div><button class="btn-gold" style="margin-top:18px;font-size:10px;padding:11px 22px" onclick="window.open('https://maps.app.goo.gl/a7psSC6ECzmbWUeu6','_blank')">Open in Google Maps ↗</button></div></div></div>
+      <div class="reveal d1">
+        <h3 style="font-family:'Cormorant Garamond',serif;font-size:20px;color:var(--charcoal);font-weight:300;margin-bottom:24px">Get in Touch</h3>
+        <div class="ct-item"><div class="ct-icon">✉</div><div><div class="ct-lbl">Email</div><div class="ct-val">preci4@rediffmail.com</div></div></div>
+        <div class="ct-item"><div class="ct-icon">☎</div><div><div class="ct-lbl">Phone</div><div class="ct-val">+91 9096980670 / 9370908987 / 9987642732</div></div></div>
+        <div class="ct-item"><div class="ct-icon">⏱</div><div><div class="ct-lbl">Working Hours</div><div class="ct-val">Mon–Sat: 10:00 AM – 7:00 PM IST</div></div></div>
+        <div class="ct-item"><div class="ct-icon">🌐</div><div><div class="ct-lbl">Website</div><div class="ct-val"><a href="http://www.kccraft.in" target="_blank" style="color:var(--gold);text-decoration:none">www.kccraft.in</a></div></div></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="footer-top">
+    <div><div class="footer-brand-name">K.C.<span> CRAFT</span></div><div class="footer-tagline">Fine Jewellery Chains · Est. 2006</div><p class="footer-desc">India's premier jewellery manufacturer specializing in ultra-lightweight jewellery. Precision-engineered gold and silver pieces for the global market. GJC Life Member · Platinium Member.</p></div>
+    <div class="footer-col"><h5>Navigate</h5><a onclick="goTo('about')">About Us</a><a onclick="goTo('products')">Products</a><a onclick="goTo('gallery')">Gallery</a><a onclick="goTo('iijs')">IIJS</a><a onclick="goTo('testimonials')">Clients</a><a onclick="goTo('contact')">Contact</a></div>
+    <div class="footer-col"><h5>Products</h5><a>Necklaces</a><a>Kadas & Bracelets</a><a>Chains</a><a>Rings</a><a>Bangles, Tops & Bali</a></div>
+    <div class="footer-col"><h5>Contact</h5><a>preci4@rediffmail.com</a><a>+91 9096980670</a><a>+91 9370908987</a><a>Mumbai, India</a><a style="margin-top:16px;opacity:.3" onclick="openAdminLogin()">Admin Panel</a></div>
+  </div>
+  <div class="footer-bottom"><p>© 2025 K.C. Craft Fine Jewellery Chains. All rights reserved.</p><p>GJC Life Member · Platinium Member · BIS Hallmark · Export Licensed</p></div>
+</footer>
+
+<!-- LIGHTBOX -->
+<div id="lightbox" onclick="closeLB()"><div class="lb-inner" onclick="event.stopPropagation()"><button class="lb-close" onclick="closeLB()">✕</button><button class="lb-nav lb-prev" onclick="lbNav(-1)">‹</button><button class="lb-nav lb-next" onclick="lbNav(1)">›</button><div id="lb-img" class="lb-img"></div><div id="lb-cap" class="lb-caption"></div></div></div>
+
+<!-- ADMIN LOGIN -->
+<div id="admin-login"><div class="login-box"><h2>Admin Access</h2><p>K.C. Craft — Restricted</p><input class="login-input" type="text" id="lu" placeholder="Username" autocomplete="off"><input class="login-input" type="password" id="lp" placeholder="Password" onkeydown="if(event.key==='Enter')doLogin()"><div class="login-err" id="lerr">Incorrect credentials. Access denied.</div><button class="admin-btn" onclick="doLogin()">Login to Dashboard</button></div></div>
+
+<!-- ADMIN PANEL -->
+<div id="admin-panel">
+  <div class="admin-sidebar"><div class="admin-logo-wrap"><div style="font-family:'Cormorant Garamond',serif;font-size:17px;color:var(--gold);letter-spacing:2px;font-weight:600">K.C.<span style="color:white"> CRAFT</span></div><p>Admin Dashboard</p></div>
+    <nav class="admin-nav"><a class="active" onclick="showSec('dash',this)"><span>⬡</span> Dashboard</a><a onclick="showSec('photos',this)"><span>🖼</span> Photo Library</a><a onclick="showSec('iijsphotos',this)"><span>🏅</span> IIJS Photos</a><a onclick="showSec('productphotos',this)"><span>💎</span> Product Photos</a><a onclick="showSec('cols',this)"><span>◈</span> Collections</a><a onclick="showSec('enqs',this)"><span>✉</span> Enquiries</a><a onclick="showSec('stats',this)"><span>📊</span> Analytics</a></nav>
+    <button class="admin-exit" onclick="closeAdmin()">← Exit to Site</button>
+  </div>
+  <div class="admin-main">
+    <div class="admin-top"><div class="admin-page-title" id="apt">Dashboard</div><div style="font-size:11px;color:rgba(255,255,255,.25)">K.C. Craft Admin</div></div>
+    <div class="admin-sec active" id="admin-dash"><div class="admin-cards"><div class="admin-card"><div class="admin-card-num" id="s-total">0</div><div class="admin-card-lbl">Total Enquiries</div></div><div class="admin-card"><div class="admin-card-num" id="s-new">0</div><div class="admin-card-lbl">New Enquiries</div></div><div class="admin-card"><div class="admin-card-num" id="s-photos">0</div><div class="admin-card-lbl">Gallery Photos</div></div><div class="admin-card"><div class="admin-card-num" id="s-today">0</div><div class="admin-card-lbl">Today's Enquiries</div></div></div><div class="admin-box"><div class="admin-box-title">Recent Enquiries</div><table class="atbl" id="dash-tbl"></table></div></div>
+    <div class="admin-sec" id="admin-photos"><div id="upload-status" style="display:none;background:#1a2a1a;border:1px solid rgba(100,200,100,.2);padding:12px 16px;margin-bottom:14px;font-size:12px;color:rgba(100,220,100,.8);border-radius:2px"></div><div style="background:#1A1714;border:1px solid rgba(201,168,76,.12);padding:18px 20px;margin-bottom:14px"><div style="font-size:9px;letter-spacing:2px;text-transform:uppercase;color:rgba(201,168,76,.5);margin-bottom:12px">Step 1 — Select Category</div><select class="aselect" id="pcat" style="max-width:260px;margin-bottom:0"><option value="necklaces">Necklaces</option><option value="kadas">Kadas</option><option value="bracelets">Bracelets</option><option value="chains">Chains</option><option value="rings">Ladies Rings</option><option value="gentsrings">Gents Rings</option><option value="bangles">Bangles</option><option value="tops">Tops</option><option value="bali">Bali</option></select><div style="font-size:9px;color:rgba(255,255,255,.22);margin-top:8px">Photo will appear on the website under this product category.</div></div><div class="upload-zone" id="upload-zone" onclick="document.getElementById('au').click()"><strong>📤 Step 2 — Upload Photo</strong><p>JPG, PNG, WEBP — works from any device, any browser<br><small style="color:rgba(201,168,76,.4);font-size:10px">Stored permanently on Cloudinary — never lost</small></p></div><input type="file" id="au" multiple accept="image/*" style="display:none" onchange="doUpload(this)"><div style="display:flex;align-items:center;justify-content:space-between;margin:18px 0 10px"><div style="font-size:9px;letter-spacing:2px;text-transform:uppercase;color:rgba(201,168,76,.3)">Uploaded Photos</div><select class="aselect" id="pcat-view" style="max-width:160px;margin-bottom:0;font-size:10px" onchange="renderPhotos()"><option value="all">All Categories</option><option value="necklaces">Necklaces</option><option value="kadas">Kadas</option><option value="bracelets">Bracelets</option><option value="chains">Chains</option><option value="rings">Ladies Rings</option><option value="gentsrings">Gents Rings</option><option value="bangles">Bangles</option><option value="tops">Tops</option><option value="bali">Bali</option></select></div><div class="photo-grid" id="photo-grid"></div></div>
+    <div class="admin-sec" id="admin-iijsphotos"><div style="font-size:11px;color:rgba(255,255,255,.35);margin-bottom:20px;line-height:1.7">Upload one photo per slot. Each slot corresponds to a position in the IIJS section on the website. Photos are saved permanently on Cloudinary.</div><div id="iijs-upload-status" style="display:none;background:#1a2a1a;border:1px solid rgba(100,200,100,.2);padding:12px 16px;margin-bottom:14px;font-size:12px;color:rgba(100,220,100,.8);border-radius:2px"></div><div id="iijs-slots-grid" style="display:grid;grid-template-columns:repeat(3,1fr);gap:12px"></div></div>
+    <div class="admin-sec" id="admin-productphotos"><div style="font-size:11px;color:rgba(255,255,255,.35);margin-bottom:20px;line-height:1.7">Upload photos for Hero section, About page, and Product cards. Each slot corresponds to a specific location on the website.</div><div id="product-upload-status" style="display:none;background:#1a2a1a;border:1px solid rgba(100,200,100,.2);padding:12px 16px;margin-bottom:14px;font-size:12px;color:rgba(100,220,100,.8);border-radius:2px"></div><div id="product-slots-grid" style="display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:20px"></div><div style="margin-top:30px;padding-top:20px;border-top:1px solid rgba(201,168,76,.1)"><div style="font-size:11px;color:rgba(255,255,255,.35);margin-bottom:15px">⚡ Quick Info: Photos are stored on Cloudinary and displayed instantly on the website.</div></div></div>
+    <div class="admin-sec" id="admin-cols"><div style="display:flex;gap:10px;margin-bottom:20px;flex-wrap:wrap"><input class="ainput" type="text" id="cn" placeholder="Collection name" style="max-width:200px;margin-bottom:0"><input class="ainput" type="text" id="cd" placeholder="Description" style="flex:1;min-width:160px;margin-bottom:0"><button class="abtn" onclick="addCol()">+ Add</button></div><table class="atbl"><thead><tr><th>Collection</th><th>Description</th><th>Status</th><th>Actions</th></tr></thead><tbody id="col-tbody"></tbody></table></div>
+    <div class="admin-sec" id="admin-enqs"><div style="display:flex;gap:10px;margin-bottom:14px;flex-wrap:wrap;align-items:center"><select class="aselect" style="max-width:150px;margin-bottom:0" onchange="filterEnqs(this.value)"><option value="all">All</option><option value="new">New</option><option value="read">Read</option></select><input class="ainput" type="text" placeholder="Search name, company..." style="flex:1;margin-bottom:0;min-width:180px" oninput="searchEnqs(this.value)"><button class="abtn" onclick="exportCSV()">Export CSV</button></div><table class="atbl"><thead><tr><th>Name</th><th>Phone</th><th>Company</th><th>Message</th><th>Date & Time</th><th>Status</th><th></th></tr></thead><tbody id="enq-tbody"></tbody></table></div>
+    <div class="admin-sec" id="admin-stats"><div class="admin-cards"><div class="admin-card"><div class="admin-card-num" id="st-total">0</div><div class="admin-card-lbl">Total Enquiries</div></div><div class="admin-card"><div class="admin-card-num" id="st-week">0</div><div class="admin-card-lbl">This Week</div></div><div class="admin-card"><div class="admin-card-num" id="st-month">0</div><div class="admin-card-lbl">This Month</div></div><div class="admin-card"><div class="admin-card-num" id="st-photos">0</div><div class="admin-card-lbl">Gallery Photos</div></div></div><div class="admin-box"><div class="admin-box-title">Enquiries — Last 6 Months</div><div class="chart-bars" id="chart-bars"></div></div></div>
+  </div>
+</div>
+
+<div id="toast"></div>
+
+<script>
+const GALLERY_DATA = [];
+const GALLERY_FILTERS = [{k:'all',l:'All'},{k:'necklaces',l:'Necklaces'},{k:'kadas',l:'Kadas'},{k:'bracelets',l:'Bracelets'},{k:'chains',l:'Chains'},{k:'rings',l:'Rings'},{k:'bangles',l:'Bangles'},{k:'tops',l:'Tops'},{k:'bali',l:'Bali'}];
+let enquiries = JSON.parse(localStorage.getItem('kc_enqs') || '[]');
+let userPhotos = JSON.parse(localStorage.getItem('kc_photos') || '[]');
+let productSlots = JSON.parse(localStorage.getItem('kc_product_slots') || '{}');
+let collections = JSON.parse(localStorage.getItem('kc_cols') || JSON.stringify([{id:1,name:'Gold Chains',desc:'Figaro, Franco, Rope, Box, Singapore',active:true},{id:2,name:'Silver Chains',desc:'925 sterling silver chains',active:true},{id:3,name:'Lightweight Collection',desc:'Ultra-lightweight everyday jewellery',active:true},{id:4,name:"Men's Collection",desc:'Kadas, rings, chains for gents',active:true}]));
+let filteredEnqs = [], lbIdx = 0, lbCat = 'all', testiIdx = 0, enqFilter = 'all', enqSearch = '';
+const CLD_CLOUD = 'dc2mjss2o', CLD_PRESET = 'KCcraft';
+const PRODUCT_SLOTS = {'hero-1':{label:'Hero Image 1',element:'hero-img-1'},'hero-2':{label:'Hero Image 2',element:'hero-img-2'},'hero-3':{label:'Hero Image 3',element:'hero-img-3'},'hero-4':{label:'Hero Image 4',element:'hero-img-4'},'about':{label:'About Page Image',element:'about-img'},'prod-1':{label:'Necklaces Card',element:'prod-img-1'},'prod-2':{label:'Kadas Card',element:'prod-img-2'},'prod-3':{label:'Bracelets Card',element:'prod-img-3'},'prod-4':{label:'Chains Card',element:'prod-img-4'},'prod-5':{label:'Gents Rings Card',element:'prod-img-5'},'prod-6':{label:'Ladies Rings Card',element:'prod-img-6'},'prod-7':{label:'Bangles Card',element:'prod-img-7'},'prod-8':{label:'Tops Card',element:'prod-img-8'},'prod-9':{label:'Bali Card',element:'prod-img-9'}};
+if(Object.keys(productSlots).length===0){for(let s in PRODUCT_SLOTS)productSlots[s]={url:'',timestamp:null};localStorage.setItem('kc_product_slots',JSON.stringify(productSlots));}
+window.addEventListener('DOMContentLoaded',()=>{applyProductSlotImages();buildGallery();buildTesti();renderIIJSSlotsAdmin();applyIIJSSlotImages();renderProductSlotsAdmin();});
+function goTo(id){document.getElementById(id).scrollIntoView({behavior:'smooth'});document.getElementById('mobile-menu').classList.remove('open');}
+function toggleMenu(){document.getElementById('mobile-menu').classList.toggle('open');}
+window.addEventListener('scroll',()=>{document.getElementById('nav').classList.toggle('scrolled',window.scrollY>60);checkReveal();});
+function checkReveal(){document.querySelectorAll('.reveal').forEach(el=>{if(el.getBoundingClientRect().top<window.innerHeight-60)el.classList.add('visible');});}
+setTimeout(checkReveal,120);
+(function(){let c=document.getElementById('particles');for(let i=0;i<24;i++){let p=document.createElement('div');p.className='particle';p.style.cssText=`left:${Math.random()*100}%;top:${Math.random()*100}%;width:${1+Math.random()*1.5}px;height:${1+Math.random()*1.5}px;animation-delay:${Math.random()*12}s;animation-duration:${9+Math.random()*10}s`;c.appendChild(p);}})();
+function goToGalleryCategory(cat){goTo('gallery');setTimeout(()=>{document.querySelectorAll('.filter-btn').forEach(btn=>{if(btn.textContent.trim().toLowerCase()===cat.toLowerCase()||btn.textContent.trim().toLowerCase().includes(cat.toLowerCase()))btn.click();});},800);}
+function buildGallery(){document.getElementById('gallery-filters').innerHTML=GALLERY_FILTERS.map(f=>`<button class="filter-btn${f.k==='all'?' active':''}" onclick="filterGallery('${f.k}',this)">${f.l}</button>`).join('');renderGallery('all');}
+function filterGallery(cat,btn){document.querySelectorAll('.filter-btn').forEach(b=>b.classList.remove('active'));btn.classList.add('active');lbCat=cat;renderGallery(cat);}
+function renderGallery(cat){let allItems=[...GALLERY_DATA,...userPhotos.map((p,i)=>({id:9000+i,cat:p.cat||'chains',label:p.label,g:p.g||'var(--gold)',isUser:true,dataUrl:p.url||p.dataUrl}))];let items=cat==='all'?allItems:allItems.filter(i=>i.cat===cat);if(!items.length){document.getElementById('gallery-grid').innerHTML='<div style="grid-column:1/-1;text-align:center;padding:60px 20px;color:rgba(0,0,0,.25);font-size:13px;letter-spacing:1px">No photos yet — upload images via the Admin Panel.</div>';return;}document.getElementById('gallery-grid').innerHTML=items.map(it=>`<div class="gallery-item" onclick="openLB(${it.id})"><div class="img-placeholder" style="height:100%;${it.dataUrl?'':'background:'+it.g}">${it.dataUrl?`<img src="${it.dataUrl}" style="width:100%;height:100%;object-fit:cover">`:`<div class="img-num" style="font-size:20px;opacity:.3">◈</div>`}</div><div class="gallery-overlay">🔍</div></div>`).join('');}
+function openLB(id){let allItems=[...GALLERY_DATA,...userPhotos.map((p,i)=>({id:9000+i,cat:p.cat||'chains',label:p.label,g:p.g||'var(--gold)',dataUrl:p.url||p.dataUrl}))];let items=lbCat==='all'?allItems:allItems.filter(i=>i.cat===lbCat);lbIdx=items.findIndex(i=>i.id===id);if(lbIdx<0)lbIdx=0;renderLB(items);document.getElementById('lightbox').classList.add('open');}
+function renderLB(items){let it=items[lbIdx]||items[0];document.getElementById('lb-img').innerHTML=it.dataUrl?`<img src="${it.dataUrl}" style="max-width:80vw;max-height:70vh;object-fit:contain">`:`<div style="width:380px;height:380px;background:${it.g};display:flex;align-items:center;justify-content:center"><div style="width:50%;height:50%;background:radial-gradient(circle at 35% 35%,rgba(255,255,255,.28),transparent);border-radius:50%"></div></div>`;document.getElementById('lb-cap').textContent=it.label;}
+function lbNav(dir){let allItems=[...GALLERY_DATA,...userPhotos.map((p,i)=>({id:9000+i,cat:p.cat||'chains',label:p.label,g:p.g||'var(--gold)',dataUrl:p.url||p.dataUrl}))];let items=lbCat==='all'?allItems:allItems.filter(i=>i.cat===lbCat);lbIdx=(lbIdx+dir+items.length)%items.length;renderLB(items);}
+function closeLB(){document.getElementById('lightbox').classList.remove('open');}
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeLB();if(e.key==='ArrowRight')lbNav(1);if(e.key==='ArrowLeft')lbNav(-1);});
+function buildTesti(){let count=document.getElementById('testi-track').children.length;let nav=document.getElementById('testi-dots');nav.innerHTML='';for(let i=0;i<count;i++){let d=document.createElement('button');d.className='testi-dot'+(i===0?' active':'');d.onclick=()=>goTesti(i);nav.appendChild(d);}}
+function goTesti(i){testiIdx=i;document.getElementById('testi-track').style.transform=`translateX(-${i*100}%)`;document.querySelectorAll('.testi-dot').forEach((d,j)=>d.className='testi-dot'+(j===i?' active':''));}
+setInterval(()=>goTesti((testiIdx+1)%3),12000);
+function submitForm(e){e.preventDefault();let now=new Date();let enq={id:Date.now(),name:document.getElementById('f-name').value.trim(),phone:document.getElementById('f-phone').value.trim(),email:document.getElementById('f-email').value.trim(),company:document.getElementById('f-company').value.trim(),message:document.getElementById('f-message').value.trim(),date:now.toLocaleDateString('en-IN'),time:now.toLocaleTimeString('en-IN',{hour:'2-digit',minute:'2-digit'}),datetime:now.toISOString(),status:'new'};enquiries.unshift(enq);localStorage.setItem('kc_enqs',JSON.stringify(enquiries));fetch('https://formspree.io/f/xykanpry',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify({name:enq.name,phone:enq.phone,email:enq.email||'',company:enq.company||'',message:enq.message,date:enq.date,time:enq.time})}).catch(()=>{});let btn=document.getElementById('submit-btn');btn.textContent='✓ Message Sent!';btn.style.background='#2a7a2a';showToast('✓ Message sent! We will contact you within 24 hours.');e.target.reset();setTimeout(()=>{btn.textContent='Send Message →';btn.style.background='';},3500);}
+function openWA(){window.open('https://wa.me/919096980670?text=Hello%20K.C.%20Craft%2C%20I%20am%20interested%20in%20your%20jewellery.','_blank');}
+function showToast(msg){let t=document.getElementById('toast');t.textContent=msg;t.classList.add('show');setTimeout(()=>t.classList.remove('show'),4000);}
+function openAdminLogin(){document.getElementById('admin-login').classList.add('open');}
+function closeLogin(){document.getElementById('admin-login').classList.remove('open');document.getElementById('lu').value='';document.getElementById('lp').value='';document.getElementById('lerr').style.display='none';}
+function doLogin(){let u=document.getElementById('lu').value.trim();let p=document.getElementById('lp').value.trim();if(u==='admin'&&p==='admin123'){closeLogin();document.getElementById('admin-panel').classList.add('open');document.body.style.overflow='hidden';renderAdmin();}else{document.getElementById('lerr').style.display='block';}}
+function closeAdmin(){document.getElementById('admin-panel').classList.remove('open');document.body.style.overflow='';}
+const SEC_TITLES={dash:'Dashboard',photos:'Photo Library',iijsphotos:'IIJS Photos',productphotos:'Product Photos',cols:'Collections',enqs:'Enquiries',stats:'Analytics'};
+function showSec(id,el){document.querySelectorAll('.admin-sec').forEach(s=>s.classList.remove('active'));document.querySelectorAll('.admin-nav a').forEach(a=>a.classList.remove('active'));document.getElementById('admin-'+id).classList.add('active');if(el)el.classList.add('active');document.getElementById('apt').textContent=SEC_TITLES[id]||id;}
+function renderAdmin(){renderDash();renderPhotos();renderCols();renderEnqs();renderStats();renderProductSlotsAdmin();}
+function renderDash(){let today=new Date().toLocaleDateString('en-IN');let todayCount=enquiries.filter(e=>e.date===today).length;document.getElementById('s-total').textContent=enquiries.length;document.getElementById('s-new').textContent=enquiries.filter(e=>e.status==='new').length;document.getElementById('s-photos').textContent=userPhotos.length;document.getElementById('s-today').textContent=todayCount;let rows=enquiries.slice(0,6);document.getElementById('dash-tbl').innerHTML='<thead><tr><th>Name</th><th>Phone</th><th>Company</th><th>Date</th><th>Time</th><th>Status</th></tr></thead><tbody>'+(rows.length?rows.map(e=>`<tr><td>${e.name}</td><td>${e.phone}</td><td>${e.company||'—'}</td><td>${e.date}</td><td>${e.time}</td><td><span class="badge badge-${e.status}">${e.status}</span></td></tr>`).join(''):'<tr><td colspan="6" style="text-align:center;color:rgba(255,255,255,.2);padding:28px">No enquiries yet. Try submitting the contact form!</td></tr>')+'</tbody>';}
+function applyProductSlotImages(){let slots=JSON.parse(localStorage.getItem('kc_product_slots')||'{}');for(let i=1;i<=4;i++){let el=document.getElementById(`hero-img-${i}`);if(el&&slots[`hero-${i}`]&&slots[`hero-${i}`].url){el.innerHTML=`<img src="${slots[`hero-${i}`].url}" alt="Hero Image ${i}" style="width:100%;height:100%;object-fit:cover;display:block">`;el.style.background='none';}}let aboutEl=document.getElementById('about-img');if(aboutEl&&slots['about']&&slots['about'].url){aboutEl.innerHTML=`<img src="${slots['about'].url}" alt="About Us" style="width:100%;height:100%;object-fit:cover;display:block">`;aboutEl.style.background='none';}for(let i=1;i<=9;i++){let el=document.getElementById(`prod-img-${i}`);if(el&&slots[`prod-${i}`]&&slots[`prod-${i}`].url){el.innerHTML=`<img src="${slots[`prod-${i}`].url}" alt="Product Image ${i}" style="width:100%;height:100%;object-fit:cover;display:block">`;el.style.background='none';}}}
+function renderProductSlotsAdmin(){let slots=JSON.parse(localStorage.getItem('kc_product_slots')||'{}');let container=document.getElementById('product-slots-grid');if(!container)return;container.innerHTML='';for(let[slotId,info]of Object.entries(PRODUCT_SLOTS)){let slotData=slots[slotId]||{url:'',timestamp:null};let hasImage=slotData.url&&slotData.url!=='';let card=document.createElement('div');card.className='admin-card';card.style.padding='16px';card.style.display='flex';card.style.flexDirection='column';card.style.gap='12px';let previewDiv=document.createElement('div');previewDiv.style.width='100%';previewDiv.style.height='120px';previewDiv.style.background='rgba(201,168,76,.05)';previewDiv.style.borderRadius='2px';previewDiv.style.display='flex';previewDiv.style.alignItems='center';previewDiv.style.justifyContent='center';previewDiv.style.overflow='hidden';if(hasImage){let img=document.createElement('img');img.src=slotData.url;img.style.width='100%';img.style.height='100%';img.style.objectFit='cover';previewDiv.appendChild(img);}else{previewDiv.innerHTML='<div style="font-size:32px;opacity:.3">📷</div>';}let label=document.createElement('div');label.style.fontSize='11px';label.style.fontWeight='500';label.style.color='rgba(201,168,76,.7)';label.style.letterSpacing='1px';label.textContent=info.label;let uploadBtn=document.createElement('button');uploadBtn.className='abtn';uploadBtn.textContent=hasImage?'Change Photo':'Upload Photo';uploadBtn.style.width='100%';uploadBtn.onclick=()=>uploadProductSlotImage(slotId);let removeBtn=document.createElement('button');removeBtn.className='abtn abtn-danger';removeBtn.textContent='Remove';removeBtn.style.width='100%';removeBtn.style.marginTop='4px';removeBtn.style.display=hasImage?'block':'none';removeBtn.onclick=()=>removeProductSlotImage(slotId);card.appendChild(previewDiv);card.appendChild(label);card.appendChild(uploadBtn);if(hasImage)card.appendChild(removeBtn);container.appendChild(card);}}
+function uploadProductSlotImage(slotId){let input=document.createElement('input');input.type='file';input.accept='image/*';input.onchange=async(e)=>{let file=e.target.files[0];if(!file)return;let fd=new FormData();fd.append('file',file);fd.append('upload_preset',CLD_PRESET);let statusDiv=document.getElementById('product-upload-status');statusDiv.style.display='block';statusDiv.innerHTML='⏳ Uploading...';try{let res=await fetch(`https://api.cloudinary.com/v1_1/${CLD_CLOUD}/image/upload`,{method:'POST',body:fd});let data=await res.json();if(data.secure_url){let slots=JSON.parse(localStorage.getItem('kc_product_slots')||'{}');slots[slotId]={url:data.secure_url,timestamp:Date.now()};localStorage.setItem('kc_product_slots',JSON.stringify(slots));statusDiv.innerHTML='✅ Upload successful!';setTimeout(()=>{statusDiv.style.display='none';},3000);renderProductSlotsAdmin();applyProductSlotImages();}else throw new Error('Upload failed');}catch(err){statusDiv.innerHTML='❌ Upload failed. Please try again.';statusDiv.style.background='#2a1a1a';statusDiv.style.color='#e55';setTimeout(()=>{statusDiv.style.display='none';},3000);}};input.click();}
+function removeProductSlotImage(slotId){if(confirm('Remove this photo? It will be deleted from the website.')){let slots=JSON.parse(localStorage.getItem('kc_product_slots')||'{}');delete slots[slotId];localStorage.setItem('kc_product_slots',JSON.stringify(slots));renderProductSlotsAdmin();applyProductSlotImages();showToast('Photo removed');}}
+function doUpload(input){let files=Array.from(input.files);if(!files.length)return;let cat=document.getElementById('pcat').value;let statusDiv=document.getElementById('upload-status');(async function(){statusDiv.style.display='block';for(let f of files){statusDiv.innerHTML=`⏳ Uploading ${f.name}...`;let fd=new FormData();fd.append('file',f);fd.append('upload_preset',CLD_PRESET);try{let res=await fetch(`https://api.cloudinary.com/v1_1/${CLD_CLOUD}/image/upload`,{method:'POST',body:fd});let data=await res.json();if(data.secure_url){userPhotos.unshift({id:Date.now()+Math.random(),cat:cat,label:f.name,dataUrl:data.secure_url,url:data.secure_url});localStorage.setItem('kc_photos',JSON.stringify(userPhotos));statusDiv.innerHTML=`✅ Uploaded ${f.name}`;setTimeout(()=>{statusDiv.style.display='none';},1500);renderPhotos();renderGallery(lbCat);renderDash();renderStats();}else throw new Error('Cloudinary failed');}catch(e){statusDiv.innerHTML=`❌ Failed ${f.name}`;statusDiv.style.background='#2a1a1a';statusDiv.style.color='#e55';setTimeout(()=>{statusDiv.style.display='none';},2500);}}statusDiv.style.display='none';input.value='';})();}
+function renderPhotos(){let cat=document.getElementById('pcat-view').value;let items=cat==='all'?userPhotos:userPhotos.filter(p=>p.cat===cat);let grid=document.getElementById('photo-grid');if(!items.length){grid.innerHTML='<div style="grid-column:1/-1;text-align:center;padding:40px;color:rgba(255,255,255,.22)">No photos in this category. Upload some!</div>';return;}grid.innerHTML=items.map(p=>`<div class="photo-thumb"><img src="${p.url||p.dataUrl}" style="width:100%;height:100%;object-fit:cover"><div class="photo-thumb-actions"><button class="abtn abtn-danger" style="padding:4px 12px" onclick="delPhoto(${p.id})">🗑</button></div></div>`).join('');}
+function delPhoto(id){if(confirm('Delete this photo permanently?')){userPhotos=userPhotos.filter(p=>p.id!==id);localStorage.setItem('kc_photos',JSON.stringify(userPhotos));renderPhotos();renderGallery(lbCat);renderDash();renderStats();showToast('Photo deleted');}}
+function renderIIJSSlotsAdmin(){let slots=JSON.parse(localStorage.getItem('kc_iijs_slots')||'{}');let container=document.getElementById('iijs-slots-grid');if(!container)return;container.innerHTML='';for(let i=1;i<=6;i++){let slotId=`iijs-${i}`;let slotData=slots[slotId]||{url:'',timestamp:null};let hasImage=slotData.url&&slotData.url!=='';let card=document.createElement('div');card.className='admin-card';card.style.padding='16px';card.style.display='flex';card.style.flexDirection='column';card.style.gap='12px';let previewDiv=document.createElement('div');previewDiv.style.width='100%';previewDiv.style.height='120px';previewDiv.style.background='rgba(201,168,76,.05)';previewDiv.style.borderRadius='2px';previewDiv.style.display='flex';previewDiv.style.alignItems='center';previewDiv.style.justifyContent='center';previewDiv.style.overflow='hidden';if(hasImage){let img=document.createElement('img');img.src=slotData.url;img.style.width='100%';img.style.height='100%';img.style.objectFit='cover';previewDiv.appendChild(img);}else{previewDiv.innerHTML='<div style="font-size:32px;opacity:.3">📷</div>';}let label=document.createElement('div');label.style.fontSize='11px';label.style.fontWeight='500';label.style.color='rgba(201,168,76,.7)';label.style.letterSpacing='1px';label.textContent=`Slot ${i}`;let uploadBtn=document.createElement('button');uploadBtn.className='abtn';uploadBtn.textContent=hasImage?'Change Photo':'Upload Photo';uploadBtn.style.width='100%';uploadBtn.onclick=()=>uploadIIJSSlotImage(slotId);let removeBtn=document.createElement('button');removeBtn.className='abtn abtn-danger';removeBtn.textContent='Remove';removeBtn.style.width='100%';removeBtn.style.marginTop='4px';removeBtn.style.display=hasImage?'block':'none';removeBtn.onclick=()=>removeIIJSSlotImage(slotId);card.appendChild(previewDiv);card.appendChild(label);card.appendChild(uploadBtn);if(hasImage)card.appendChild(removeBtn);container.appendChild(card);}}
+function uploadIIJSSlotImage(slotId){let input=document.createElement('input');input.type='file';input.accept='image/*';input.onchange=async(e)=>{let file=e.target.files[0];if(!file)return;let fd=new FormData();fd.append('file',file);fd.append('upload_preset',CLD_PRESET);let statusDiv=document.getElementById('iijs-upload-status');statusDiv.style.display='block';statusDiv.innerHTML='⏳ Uploading...';try{let res=await fetch(`https://api.cloudinary.com/v1_1/${CLD_CLOUD}/image/upload`,{method:'POST',body:fd});let data=await res.json();if(data.secure_url){let slots=JSON.parse(localStorage.getItem('kc_iijs_slots')||'{}');slots[slotId]={url:data.secure_url,timestamp:Date.now()};localStorage.setItem('kc_iijs_slots',JSON.stringify(slots));statusDiv.innerHTML='✅ Upload successful!';setTimeout(()=>{statusDiv.style.display='none';},3000);renderIIJSSlotsAdmin();applyIIJSSlotImages();}else throw new Error('Upload failed');}catch(err){statusDiv.innerHTML='❌ Upload failed. Please try again.';statusDiv.style.background='#2a1a1a';statusDiv.style.color='#e55';setTimeout(()=>{statusDiv.style.display='none';},3000);}};input.click();}
+function removeIIJSSlotImage(slotId){if(confirm('Remove this photo? It will be deleted from the website.')){let slots=JSON.parse(localStorage.getItem('kc_iijs_slots')||'{}');delete slots[slotId];localStorage.setItem('kc_iijs_slots',JSON.stringify(slots));renderIIJSSlotsAdmin();applyIIJSSlotImages();showToast('Photo removed');}}
+function applyIIJSSlotImages(){let slots=JSON.parse(localStorage.getItem('kc_iijs_slots')||'{}');for(let i=1;i<=6;i++){let el=document.getElementById(`iijs-ph-${i}`);if(el&&slots[`iijs-${i}`]&&slots[`iijs-${i}`].url){el.innerHTML=`<img src="${slots[`iijs-${i}`].url}" alt="IIJS Photo ${i}" style="width:100%;height:100%;object-fit:cover;display:block">`;el.style.background='none';}}}
+function renderCols(){let tbody=document.getElementById('col-tbody');tbody.innerHTML=collections.map(c=>`<tr><td>${c.name}</td><td>${c.desc}</td><td>${c.active?'Active':'Inactive'}</td><td><button class="abtn abtn-danger" style="padding:3px 12px" onclick="toggleCol(${c.id})">Toggle</button></td></tr>`).join('');}
+function addCol(){let name=document.getElementById('cn').value.trim();let desc=document.getElementById('cd').value.trim();if(!name)return showToast('Collection name required');let newId=Date.now();collections.push({id:newId,name,desc,active:true});localStorage.setItem('kc_cols',JSON.stringify(collections));renderCols();document.getElementById('cn').value='';document.getElementById('cd').value='';showToast('Collection added');}
+function toggleCol(id){let col=collections.find(c=>c.id===id);if(col)col.active=!col.active;localStorage.setItem('kc_cols',JSON.stringify(collections));renderCols();showToast(`Collection ${col.active?'activated':'deactivated'}`);}
+function filterEnqs(v){enqFilter=v;renderEnqs();}
+function searchEnqs(v){enqSearch=v.toLowerCase();renderEnqs();}
+function renderEnqs(){let data=enquiries;if(enqFilter!=='all')data=data.filter(e=>e.status===enqFilter);if(enqSearch)data=data.filter(e=>e.name.toLowerCase().includes(enqSearch)||(e.company||'').toLowerCase().includes(enqSearch));filteredEnqs=data;let tbody=document.getElementById('enq-tbody');tbody.innerHTML=data.map(e=>`<tr><td>${e.name}</td><td>${e.phone}</td><td>${e.company||'—'}</td><td style="max-width:200px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${e.message.substring(0,50)}${e.message.length>50?'...':''}</td><td>${e.date} ${e.time}</td><td><span class="badge badge-${e.status}">${e.status}</span></td><td><button class="abtn" style="padding:3px 12px" onclick="markRead(${e.id})">✓ Read</button></td></tr>`).join('');}
+function markRead(id){let idx=enquiries.findIndex(e=>e.id===id);if(idx!==-1&&enquiries[idx].status!=='read'){enquiries[idx].status='read';localStorage.setItem('kc_enqs',JSON.stringify(enquiries));renderEnqs();renderDash();renderStats();showToast('Marked as read');}}
+function exportCSV(){let csv="Name,Phone,Email,Company,Message,Date,Time,Status\n";filteredEnqs.forEach(e=>{csv+=`"${e.name.replace(/"/g,'""')}","${e.phone}","${e.email||''}","${(e.company||'').replace(/"/g,'""')}","${e.message.replace(/"/g,'""')}","${e.date}","${e.time}","${e.status}"\n`;});let blob=new Blob([csv],{type:'text/csv'});let a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=`kccraft_enquiries_${new Date().toISOString().slice(0,19)}.csv`;a.click();URL.revokeObjectURL(a.href);showToast('CSV exported');}
+function renderStats(){document.getElementById('st-total').textContent=enquiries.length;let now=new Date();let weekAgo=new Date(now.getTime()-7*86400000);let monthAgo=new Date(now.getTime()-30*86400000);let weekCount=enquiries.filter(e=>new Date(e.datetime)>weekAgo).length;let monthCount=enquiries.filter(e=>new Date(e.datetime)>monthAgo).length;document.getElementById('st-week').textContent=weekCount;document.getElementById('st-month').textContent=monthCount;document.getElementById('st-photos').textContent=userPhotos.length;let months=[];for(let i=5;i>=0;i--){let d=new Date();d.setMonth(d.getMonth()-i);months.push(d.toLocaleString('default',{month:'short'}));}let counts=months.map(m=>{let monthNames=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];let monthIndex=monthNames.indexOf(m);return enquiries.filter(e=>{let d=new Date(e.datetime);return d.getMonth()===monthIndex&&d.getFullYear()===new Date().getFullYear();}).length;});let maxCount=Math.max(...counts,1);document.getElementById('chart-bars').innerHTML=counts.map((c,i)=>`<div class="cbar-wrap"><div class="cbar" style="height:${(c/maxCount)*100}%"></div><div class="cbar-lbl">${months[i]}</div><div style="font-size:9px;color:rgba(255,255,255,.2)">${c}</div></div>`).join('');}
+</script>
+</body>
+</html>
